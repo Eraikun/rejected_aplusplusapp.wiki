@@ -1,6 +1,5 @@
 # Welcome to the edi_aplusplusapp wiki!
-## Given task:
-App Description:
+## App Description:
 The assignment is to write a fictional company's employee management system. This company is 
 organized in separate teams of employees with one team leader per team. Every employee has an 
 hourly rate they get paid for their work. Not everybody in the company is a full time employee. Team 
