@@ -2,6 +2,6 @@
 ### Sequence Diagram
 ![Sequence Diagram](https://www.alpekom.com/edi/sequenceDiagram.png)
 ### Class Diagram
-![Class Diagram](https://www.alpekom.com/edi/ClassDiagram.png)
+![Class Diagram](https://www.alpekom.com/edi/classDiagram.png)
 ### State Diagram
 ![State Diagram](https://www.alpekom.com/edi/stateDiagram.png)
